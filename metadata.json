@@ -1,0 +1,5 @@
+{
+  "name": "Remix: WeatherNow",
+  "description": "A real-time weather application providing temperature, humidity, and wind speed data for cities worldwide using the OpenWeatherMap API.",
+  "requestFramePermissions": []
+}
